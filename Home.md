@@ -1,9 +1,5 @@
-<!DOCTYPE>
-<html>
-<head>
-<body>
-<img>
-https://im.popoim.com/upload/images/202404/26662b2130ed11.jpg
-</img>
-<img>//im.popoim.com/upload/images/202404/26662b217d326f.jpg
-</img>
+![图片](https://im.popoim.com/upload/images/202404/26662b2130ed11.jpg)
+![图片](https://im.popoim.com/upload/images/202404/26662b217d326f.jpg)
+[泡泡im](https://popoim.com/im/h5)
+`**_门主电子邮箱 15062674741@139.com_**`
+`**_门主泡泡im号 bluesoul_**`
